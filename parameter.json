@@ -1,0 +1,9 @@
+{
+  "sesi": 30,
+  "users": 100,
+  "durasi": 20,
+  "warmup": 5,
+  "jeda": 5,
+  "seed": 42,
+  "io_delay_s": 0.03
+}
